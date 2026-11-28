@@ -2,6 +2,7 @@
 import MainLayout from "../layouts/MainLayout.astro";
 import CurrentLinks from "../components/CurrentLinks.astro";
 import SiteMotto from "../components/SiteMotto.astro";
+import EmailContact from "../components/EmailContact.astro";
 ---
 
 <MainLayout
@@ -38,6 +39,8 @@ import SiteMotto from "../components/SiteMotto.astro";
 					Telegram csoport
 				</a>
 			</nav>
+			<!-- A kezdőlapon is a közös, témához illeszkedő emailes kapcsolat jelenik meg. -->
+			<EmailContact />
 		</aside>
 
 		<section class="home-content" aria-labelledby="home-title" data-pagefind-body>

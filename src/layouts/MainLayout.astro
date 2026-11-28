@@ -5,6 +5,7 @@ import SiteIdentity from "../components/SiteIdentity.astro";
 import CurrentLinks from "../components/CurrentLinks.astro";
 import SiteMotto from "../components/SiteMotto.astro";
 import SurveyPrompt from "../components/SurveyPrompt.astro";
+import EmailContact from "../components/EmailContact.astro";
 
 interface Props {
 	title: string;
@@ -64,6 +65,8 @@ const socialImageUrl = new URL(socialImage?.src ?? "/social-preview.png", Astro.
 			<div class:list={["site-layout", brandTone !== "default" && `site-layout-${brandTone}`, theme === "magazine" && "site-layout-magazine", theme === "current" && "site-layout-current"]}>
 				<aside class="site-brand" aria-label={brandLabel ?? (lang === "en" ? "Organization" : "Szervezet")}>
 					<slot name="brand"><SiteIdentity lang={lang} /></slot>
+					<!-- A kapcsolat a saját tartalmú bal sávokban is utolsóként jelenik meg. -->
+					<EmailContact lang={lang} />
 				</aside>
 				<div class="site-content" data-pagefind-body>
 					<slot />

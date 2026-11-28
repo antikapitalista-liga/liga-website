@@ -8,6 +8,11 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Content ordering
+
+- Show dated articles and writings newest first by `publishedAt`; do not rely on source-array order.
+- In category overviews, order categories by the date of their newest article, with categories without dated articles last.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build
