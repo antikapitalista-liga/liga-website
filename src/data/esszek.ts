@@ -90,4 +90,31 @@ export const arokEsHid: Article = {
 	],
 };
 
-export const esszek: Article[] = [ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid];
+// Az önálló kisesszé-oldal és a kategórialista ugyanebből az adatból készül; a portré a szöveg végére kerül.
+export const warrenBuffett: Article = {
+	id: "warren-buffett",
+	slug: "warren-buffett",
+	title: "Warren Buffett",
+	subtitle:
+		"A kapitalizmus egyik kedvenc alakja nem a kegyetlen üzletember, hanem a jótékony milliárdos. Az a figura, aki előbb felhalmozza a nyereményt, majd nagylelkűen oszt vissza belőle. Warren Buffett életműve nem pusztán egy ember története, hanem egy korszaké, amely a tőkefelhalmozást a siker legmagasabb formájává emelte.",
+	publishedAt: "2026-12-02",
+	publishedLabel: "2026. december 2.",
+	url: "/magazin/essze/warren-buffett/",
+	image: {
+		src: "/warren-buffett-2026-12.jpg",
+		alt: "Warren Buffett portréja.",
+		width: 960,
+		height: 640,
+	},
+	paragraphs: [
+		"Meghalt Warren Buffett. A modern kapitalizmus egyik legismertebb alakja, a Berkshire Hathaway vezetője, a világ egyik leggazdagabb embere. Élettörténete gyakran az amerikai álom testet öltött bizonysága. Egy ember, aki türelemmel, fegyelemmel és kivételes pénzügyi érzékkel olyan vagyont halmozott fel, amely országok gazdasági teljesítményével vetekedett. Személyes tehetsége az volt, és ezért válhatott történelmi jelentőségűvé, hogy rendkívüli hatékonysággal tudta gyarapítani és sokszorozni a tőkét. Életműve ezért nem elsősorban Warren Buffetről szól, hanem sokkal inkább arról a rendszerről, amelyben a tőke növekedésének mértéke és aránytalansága látványosan átlépett egy küszöböt.",
+		"Buffett nem a kapitalizmus kivétele volt. Nem hiba a képletben. Nem rendellenesség. Éppen ellenkezőleg: a rendszer egyik legtökéletesebb terméke. Az ő története mutatja meg, mit jutalmaz a kapitalizmus. Nem az emberi minőséget, hanem azt a képességet, amellyel valaki a tőke növekedését minden más szempont elé képes helyezni. Nem probléma, hogy egy ember meggazdagszik a tehetségéből. A problémák egyike, hogy a gazdagság felhalmozása egy magát értéksemlegesnek láttatni akaró korban valamiféle eltorzult eszményképpé válhatott, ugyanakkor az ilyen mértékű tőkefelhalmozás következményeinek szinte kötelező vizsgálatán illedelmesen átlépünk. A gazdákat nem bántjuk.",
+		"A XXI. század elejére világossá vált, hogy a korlátlan növekedésnek ára van. Környezeti pusztulás. Erőforrás-kimerülés. Társadalmi atomizáció. Egyre nagyobb függés a folyamatos fogyasztástól és terjeszkedéstől. A kapitalizmus sikere nem elválasztható ezektől a folyamatoktól. A logika, amely a rendkívüli vagyongyarapodás lehetőségét támogatja, ugyanaz a logika, amely a folyamatos növekedés kényszerének normalitásként való beállítása mögött is áll.",
+		"Buffettet sokan filantrópként is ünnepelték. Vagyona egy részét jótékony célokra ajánlotta fel, és ezt a nyilvánosság képes erkölcsi nagyságként értelmezni. Érdemes azonban megállni ennél a pontnál. Kérdés ugyanis, hogy miért vált szükségessé a filantrópia. A modern világ egyik különös erkölcsi ellentmondása, hogy ugyanazt az embert először azért ünnepli, mert rendkívüli vagyont halmoz fel, majd másodszor azért, mert annak egy részét visszaadja. A figyelem ilyenkor a visszaadás gesztusára irányul, nem arra a folyamatra, amely a felhalmozást lehetővé tette.",
+		"Az embertelenné torzult gazdasági berendezkedésen az emberbarátság csak mindenkori szépségtapasz lehet. Cselekedetei nem meghaladják, hanem legitimálják az embertelen berendezkedés működését. Az igazán emberbarát ember nem attól lesz emberbarát, hogy élete végén alapítványokat finanszíroz. Az emberbarátság nem a vagyon után kezdődik, nem külön fejezet egy életműben. Ha valaki az embereket helyezi minden más elé, akkor ezt a vagyon gyarapítása közben is teszi. Akkor is, amikor döntéseket hoz. Akkor is, amikor előnyökhöz jut. Akkor is, amikor nyereséget termel. Egy valóban filantróp ember valószínűleg már eleve képtelen meggazdagodni.",
+		"A filantrópia ezért mindig visszás látvány. Előbb végignézzük, ahogy a rendszer a versenyt, a koncentrációt, a felhalmozást és az egyenlőtlen erőviszonyokat jutalmazza. Ezután ugyanennek a folyamatnak a végén megjelenik a jótékonyság, mintha képes lenne visszamenőleg feloldani mindazt, ami előtte történt. A kapitalizmus egyik kedvenc alakja nem a kegyetlen üzletember, hanem a jótékony milliárdos. Az a figura, aki előbb győz a rendszerben, majd nagylelkűen oszt vissza a nyereményéből. Így a rendszer nemcsak a győzelmet ünnepli, hanem annak erkölcsi igazolását is megteremti.",
+		"Warren Buffett halálával nem egy kivételes ember története zárult le. Egy korszak egyik legtisztább szimbóluma távozott. Pályafutása egyszerre mutat rá a kapitalizmus rendkívüli hatékonyságára és annak alapvető ellentmondásaira, ha nyitott szemmel nézzük. Megmutatja, milyen messzire juthat a vagyon felhalmozásának logikája. És megmutatja azt is, ahogy a bolygó élő rendszereit rákos daganatként elemésztő rendszer üzemeltetői végül filantrópiával és más önigazoló narratívákkal próbálnak erkölcsi felmentést találni azokra a következményekre, amelyeket magából a rendszerből következnek.",
+	],
+};
+
+export const esszek: Article[] = [ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid, warrenBuffett];
