@@ -14,7 +14,8 @@ const isEnglish = lang === "en";
 	data-success-label={isEnglish ? "The email address has been copied." : "Az emailcím a vágólapra került."}
 	data-error-label={isEnglish ? "Copying failed. Please try again." : "A másolás nem sikerült. Próbáld újra."}
 >
-	<p>{isEnglish ? "Email address" : "Emailcím"}</p>
+	<!-- Az elérhetőség megérintése vagy aktiválása nyitja meg a másolási lehetőséget. -->
+	<button type="button" class="email-contact-trigger" aria-expanded="false">{isEnglish ? "Email address" : "Emailcím"}</button>
 	<button type="button" class="email-contact-copy" data-email="antikapitalistaliga.kapcsolat@proton.me" aria-live="polite" hidden>
 		{isEnglish ? "Copy to clipboard" : "Másolás vágólapra"}
 	</button>
@@ -24,16 +25,36 @@ const isEnglish = lang === "en";
 <script>
 	// Minden bal oldali elérhetőség saját gombbal és időzített visszajelzéssel működik.
 	for (const contact of document.querySelectorAll<HTMLElement>(".email-contact")) {
+		const trigger = contact.querySelector<HTMLButtonElement>(".email-contact-trigger");
 		const button = contact.querySelector<HTMLButtonElement>(".email-contact-copy");
 		const status = contact.querySelector<HTMLElement>(".email-contact-status");
 		const { copyLabel, successLabel, errorLabel } = contact.dataset;
 		const email = button?.dataset.email;
-		if (!button || !status || !email || !copyLabel || !successLabel || !errorLabel) {
+		if (!trigger || !button || !status || !email || !copyLabel || !successLabel || !errorLabel) {
 			throw new Error("Az emailcím másolási felülete hiányos.");
 		}
 
 		let resetTimeout: ReturnType<typeof setTimeout>;
+		// A nyitott állapotot az érintés, a billentyűzet és a kisegítő technológiák is követik.
+		const setOpen = (open: boolean) => {
+			contact.dataset.open = String(open);
+			trigger.setAttribute("aria-expanded", String(open));
+		};
 		button.hidden = false;
+		trigger.addEventListener("click", () => {
+			setOpen(trigger.getAttribute("aria-expanded") !== "true");
+		});
+		document.addEventListener("click", (event) => {
+			if (event.target instanceof Node && !contact.contains(event.target)) {
+				setOpen(false);
+			}
+		});
+		contact.addEventListener("keydown", (event) => {
+			if (event.key === "Escape") {
+				setOpen(false);
+				trigger.focus();
+			}
+		});
 		button.addEventListener("click", async () => {
 			window.clearTimeout(resetTimeout);
 			try {
@@ -45,6 +66,10 @@ const isEnglish = lang === "en";
 				status.textContent = "";
 				resetTimeout = window.setTimeout(() => {
 					button.textContent = copyLabel;
+					if (document.activeElement === button) {
+						trigger.focus({ preventScroll: true });
+					}
+					setOpen(false);
 				}, 2500);
 			} catch (error) {
 				console.error("Az emailcím másolása nem sikerült.", error);
@@ -66,8 +91,16 @@ const isEnglish = lang === "en";
 		overflow-wrap: anywhere;
 	}
 
-	.email-contact p {
+	/* A nyitógomb megtartja az eredeti felirat megjelenését. */
+	.email-contact-trigger {
 		margin: 0;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		color: inherit;
+		font: inherit;
+		text-align: left;
+		cursor: pointer;
 	}
 
 	/* A címke az aktuális bal sáv színét és annak világosabb árnyalatát használja. */
@@ -86,13 +119,14 @@ const isEnglish = lang === "en";
 		white-space: nowrap;
 		cursor: pointer;
 		opacity: 0;
+		visibility: hidden;
 		pointer-events: none;
 	}
 
-	/* Egérrel csak rámutatáskor látható, billentyűzettel pedig fókusznál is elérhető. */
-	.email-contact:hover .email-contact-copy,
-	.email-contact-copy:focus-visible {
+	/* Aktiváláskor látható és elérhető az érintéssel vagy billentyűzettel másolóknak. */
+	.email-contact[data-open="true"] .email-contact-copy {
 		opacity: 1;
+		visibility: visible;
 		pointer-events: auto;
 	}
 
@@ -101,14 +135,11 @@ const isEnglish = lang === "en";
 		font-size: 0.9rem;
 	}
 
-	@media (hover: none) {
-		/* Érintőképernyőn a mindig látható gomb nem takarja az előző elemet. */
-		.email-contact {
-			margin-top: 42px;
-		}
-
-		.email-contact-copy:not([hidden]) {
+	@media (min-width: 1101px) and (hover: hover) {
+		/* A széles elrendezésben az eredeti rámutatásos megjelenés is megmarad. */
+		.email-contact:hover .email-contact-copy:not([hidden]) {
 			opacity: 1;
+			visibility: visible;
 			pointer-events: auto;
 		}
 	}
