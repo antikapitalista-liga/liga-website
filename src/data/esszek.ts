@@ -1,5 +1,33 @@
 import type { Article } from "./aktualis";
 
+// A kisesszé adatai a magazin listájában és saját oldalán egyaránt megjelennek.
+export const tevesTarsitasok: Article = {
+	id: "teves-tarsitasok-demokracia-es-kapitalizmus",
+	slug: "teves-tarsitasok-demokracia-es-kapitalizmus",
+	title: "Téves társítások: demokrácia és kapitalizmus",
+	subtitle:
+		"A modern ember számára a demokrácia és a kapitalizmus szinte természetes párost alkot. Annyira természeteset, hogy kapcsolatuk szükségszerűsége ritkán szorul magyarázatra. De vajon ha egy kicsit megvakargatjuk ezt a bizonyosságot, mi marad belőle? Történelmi tény, vagy csupán egy régóta ismételt gondolati séma?",
+	publishedAt: "2026-12-08",
+	publishedLabel: "2026. december 8.",
+	url: "/magazin/essze/teves-tarsitasok-demokracia-es-kapitalizmus/",
+	imageAfterParagraph: 4,
+	image: {
+		src: "/teves-tarsitasok-demokracia-es-kapitalizmus.jpg",
+		alt: "Két pihenő réce a vízparton.",
+		width: 1368,
+		height: 768,
+	},
+	paragraphs: [
+		"Téves társítások alatt azt értjük, amikor bizonyos, történelmileg együtt mozgó vagy rendszeresen együtt emlegetett fogalmak idővel annyira összefonódnak a közgondolkodásban, hogy kapcsolatukat már nem egyszerűen megszokottnak, hanem természetesnek és szükségszerűnek tekintik. A folyamat végére, miközben az eredetileg különálló fogalmak jelentése fokozatosan módosul és torzul, bizonyos vonatkozásokban részben egymás szinonimáiként kezdenek működni. E felfogás később gyakran a véleményformáló nyilvánosságban is megjelenik, ahol a fogalmak közötti esetleges vagy történetileg kialakult kapcsolatot lényegi összetartozásként kezdik értelmezni. Ezt a jelenséget, ha kellő éberséggel figyeljük a közbeszédet és a nyilvános gondolkodást, jóval gyakrabban megfigyelhetjük, mint elsőre hinnénk. Most első körben a demokrácia és a kapitalizmus ilyetén módon való összemosódását vesszük szemügyre.",
+		"Az összemosódás kezdete, de egyben már egy hibás állapot jellegzetes megfogalmazása talán így hangzik: „A kapitalizmus nélküli demokrácia fogalmilag vagy gyakorlati értelemben lehetetlen.” Ezt a két fogalom kapcsolatának történelmi szükségszerűségként való kezelésének nevezhetjük. Ennél valamivel szorosabb társításbeli torzulás, amikor a két fogalom létét kölcsönösen feltételezzük és egymáshoz kötjük. Erre példa a következő állítás: „Demokrácia csak kapitalizmusban működhet, kapitalizmus pedig csak demokráciában.” Bár ez konkrétabb megfogalmazás, nehéz volna egyértelműen eldönteni, hogy a két állítás közül melyik tekinthető helytelenebbnek. A sor végén pedig eljutunk a teljes azonosításig: „A kapitalizmus és a demokrácia ugyanannak a rendszernek két neve.” Ezt a megfogalmazást valószínűleg ritkábban halljuk az előző kettőnél, ám a közvélekedés szintjén mégis tetten érhető.",
+		"A történelmi szükségszerűség téveszméjének eloszlatásához mindenekelőtt néhány történeti tényt kell megjegyeznünk. A kapitalizmus, még legtágabb értelmezésében is, jóval későbbi történelmi fejlemény, mint azt sokan feltételezik. Felszínes szemlélő számára lehetnek olyan ókori jelenségek, amelyek a kapitalizmus egyes vonásaira emlékeztetnek, ám ezek a modern értelemben vett kapitalizmussal nem azonosak. A fogalom legszűkebb és legáltalánosabban elfogadható meghatározása szerint a kapitalizmus olyan gazdasági rendszer, amelyben a termelőeszközök túlnyomórészt magántulajdonban vannak, és a termelés elsődlegesen piaci csere és nyereségszerzés céljából történik.",
+		"Ezzel szemben a korai demokráciák jóval korábban megjelentek. Bár ezek sok tekintetben távol álltak a mai demokratikus eszményektől, saját koruk fogalmai szerint demokráciáknak számítottak, és annak is nevezték őket. A kapitalizmus ráadásul, mint Európában kialakuló gazdasági rendszer, megelőzte ugyan a modern, általános választójogra és politikai jogegyenlőségre épülő demokráciát, magát a demokrácia fogalmát és történeti létezését azonban nem. A demokrácia történetileg idősebb a kapitalizmusnál, a kapitalizmus pedig történetileg idősebb a modern tömegdemokráciánál. Már pusztán ez a tény is elegendő ahhoz, hogy a kettő szükségszerű összetartozásának tézise komoly magyarázatra szoruljon. Mindezek alapján könnyen belátható, hogy a kapitalizmus nélküli demokrácia éppúgy lehetséges, mint a demokrácia nélküli kapitalizmus. Ezzel egyébként bemutattuk azt is, miért hibás e fogalmak létét, a történelmi szempontok elhagyásával, egymástól kölcsönösen függőként feltételezni.",
+		"Ha a demokrácia és a kapitalizmus sem történetileg, sem fogalmilag nem tartoznak szükségszerűen össze, akkor miként kapcsolódhattak mégis ennyire szorosan egymáshoz a közgondolkodásban? A modern nyugati társadalmak történetének jelentős részében a kettő valóban együtt volt jelen. A kapitalizmus kibontakozása és a modern képviseleti demokráciák kialakulása részben párhuzamos folyamatok voltak, így sokak számára természetesnek tűnt, hogy egyik a másik feltétele. E történelmi együttállás azonban önmagában még nem bizonyít szükségszerű kapcsolatot. Ahogyan két jelenség egy időben való megjelenéséből sem következik, hogy azonos eredetűek vagy egymásból következnek, úgy a kapitalizmus és a demokrácia nyugati együttélése sem teszi őket fogalmilag elválaszthatatlanná. Ebben jelentős szerepe lehet annak is, hogy a legtöbb ma élő nemzedék számára a két jelenség együttes jelenléte közvetlen történelmi tapasztalat. A tapasztalat azonban idővel könnyen sémává merevedik, a séma pedig átveheti a vizsgálódás helyét. Így ami eredetileg megfigyelés volt, fokozatosan előfeltevéssé, majd kimondatlan axiómává válhat. A történelmi együttélés tapasztalata tehát önmagában még nem bizonyít összetartozást, csupán megmagyarázhatja, hogy miért vált a két fogalom kapcsolata olyan széles körben elfogadottá a közgondolkodásban.",
+		"Ezek után egy másféle cáfolatot igényel az a társítás, amely a kapitalizmust és a demokráciát már ugyanazon jelenség két, csupán árnyalatban vagy nézőpontban eltérő megnevezéseként kezeli. Ebben az esetben ugyanis már nem történelmi, hanem fogalmi problémával állunk szemben. Szigorúan véve ez az állítás különösebb cáfolatot nem is igényel. A kapitalizmus egy gazdasági rendszer neve, míg a demokrácia a politikai és társadalmi berendezkedés egyik formája. A kettő ezért eleve különböző kérdésekre ad választ: az egyik arra, hogy miként szerveződik a gazdaság, a másik arra, hogy miként szerveződik a politikai hatalom. A két fogalom összekapcsolása természetesen lehetséges, hiszen, amint azt a Nyugat elmúlt évszázadai mutatják, egyazon társadalomban egyszerre is jelen lehetnek. Azonosításuk azonban csak úgy lehetséges, ha figyelmen kívül hagyjuk a gazdasági és a politikai rend közötti alapvető különbséget. A kapitalizmus és a demokrácia azonosítása ezért csak addig tűnhet értelmezhető felvetésnek, amíg e különbség elsikkad; ezen a ponton ugyanis már nem történelmi vagy politikai vitáról, hanem egyszerű fogalmi tévedésről beszélünk.",
+		"Úgy véljük ezzel közérthetően körbejártuk ezt a helytelen társítást. Egyebek iránt a számos hasonló kapcsolás közül számunkra különösen kiemelkedő az antikapitalizmus és a kommunizmus kapcsolatának a kérdése. Ez a következőkben egy külön vizsgálat hasonlóan rövid tárgya lesz.",
+	],
+};
+
 export const ketpartRendszer: Article = {
 	id: "ketpartrendszer",
 	slug: "ketpartrendszer",
@@ -117,4 +145,4 @@ export const warrenBuffett: Article = {
 	],
 };
 
-export const esszek: Article[] = [ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid, warrenBuffett];
+export const esszek: Article[] = [tevesTarsitasok, ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid, warrenBuffett];
