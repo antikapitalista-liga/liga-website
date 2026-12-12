@@ -1,5 +1,34 @@
 import type { Article } from "./aktualis";
 
+// A kisesszé adatai a magazin listájában és saját oldalán jelennek meg; a kép az utolsó három bekezdés előtt áll.
+export const mestersegesIntelligenciaEsZoldAtallas: Article = {
+	id: "mesterseges-intelligencia-es-zold-atallas",
+	slug: "mesterseges-intelligencia-es-zold-atallas",
+	title: "Mesterséges Intelligencia és Zöld Átállás",
+	subtitle:
+		"A jövőről szóló vitákat ma többnyire a zöld technológiák és a mesterséges intelligencia uralják. Kevésbé népszerű felvetés, hogy ezek talán nem a válság megoldásai, hanem egy növekedési kényszerek által működtetett rendszer utolsó nagy alkalmazkodási kísérletei.",
+	publishedAt: "2026-12-12",
+	publishedLabel: "2026. december 12.",
+	url: "/magazin/essze/mesterseges-intelligencia-es-zold-atallas/",
+	imageAfterParagraph: 5,
+	image: {
+		src: "/mesterseges-intelligencia-es-zold-atallas.png",
+		alt: "Virágos, kivágott fákkal borított dombon dollárjellel jelölt bunker, a háttérben romos várossal.",
+		width: 1505,
+		height: 768,
+	},
+	paragraphs: [
+		"Előzetesen annyit jegyezzünk meg, hogy az AI-nak vagy MI-nek nevezett technológiának szerintünk semmi köze az intelligenciához; csupán egy rendkívül fejlett, mimikrit alkalmazó keresőrendszer. Ehhez hasonlóan a Zöld Átállás sem nem zöld, sem nem átállás, hanem a kapitalizmus önmentő mechanizmusai közül a legutolsó; ha úgy tetszik a méregzöldből a méreg.",
+		"Korunk a polikrízis kezdetének a kora. Ez nincs kihirdetve sehol, és aki beszél róla, azt hajlamosak vagyunk futóbolondnak vagy mániákusnak tartani, még ha végiggondolva be is kell látnunk, hogy igaza van. Ha nincs szerencsénk gyorsan a szőnyeg alá söpörni az épp bemutatott összefüggéseket, rendszerint technológiába, tudományba vagy valamilyen újságírói mákonyba vetett vakhittel nyugtatjuk magunkat. Ezt rosszabb esetben még okosságnak is hisszük, miközben a hallott információt az agyunk „jelentéktelen dolgok” feliratú fakkjába süllyesztjük.",
+		"A polikrízisről való tudás nyugtalanító, nyomasztó és kiábrándító, feldolgozhatósága hasonlít a gyász feldolgozhatóságához. A legrémisztőbb az egészben talán annak a szükségszerű tudomásulvétele, hogy már mindennel elkéstünk, ami a kibontakozó eseményeket megállíthatta volna mondjuk 25-30 éve. Lassítani, enyhébb lefolyásúvá tenni a várható következményeket esetleg még lehetne, de a közéletben uralkodó viszonyok, tematikák, irányok, erők és sodrások világszerte ez ellen dolgoznak. Így az egyes embernek nem marad más választása, mint magában – vagy ha szerencsésebb, egy kisebb helyi közösségben – érzelmileg és akár fizikailag hangolódni arra, hogy legalább ne teljesen váratlanul érje utol a jövő.",
+		"Nincs az a politikai párt, amelyik még az utolsó pillanatban is ne a mindenkinek jobb lesz, ha mi győzünk mondattal összefoglalható populista főtételt harsogná, hogy közelebb kerüljön a hatalomhoz, amit ha meg is kaparint, a dolgok menetébe végül úgyis alig lesz konkrét beleszólása, pont a fentebb említett arctalan és névtelen mechanizmusok miatt. Minden lényeges változtatás az amúgy is ingatag status quo ellen hatna, viszont működésük nem arról szól, hogy évek munkáját hetek alatt tönkre tegyék.",
+		"Nem vagyunk meggyőződve arról, hogy akik a világban valóságos döntési körrel bírnak ezzel tisztában vannak, de arról igen, hogy vannak köztük ilyenek. Őket hatalmas pénzek emelték pozícióba, és minden tudásuk ellenére erősen korlátozott a mozgásterük: vélelmezhetően csak olyan döntéseket hozhatnak, amiből a nagytőke nem jöhet ki megrövidülten. A nagytőkének viszont van egy olyan rossz reflexe, hogy számára a nem elég növekedés is megrövidülés. A kör ezzel bezárult, tudástól, elképzeléstől, akarattól függetlenül, nem marad másnak tere, mint ideológiai alapú pótcselekvéseknek.",
+		"Ezeknek a pótcselekvéseknek a legdrágább foglalata mindaz, amit Zöld Átállás gyűjtőnév alatt ismerhettünk meg. A dolog akár tiszteletreméltó is lehetne, mint annak a zeneszerzőnek az igyekezete, aki haldokló szerettei számára írná meg a világ legmegindítóbb temetési zeneművét. Néhány részletétől eltekintve a Zöld Átállás nem csökkenti, hanem jelen időben egyre inkább növeli azt a termelési volument, amit csökkenteni kéne, hiszen párhuzamosan fut a jelennek és a jövőnek dolgozó ipar, hogy egyszer a jelen dolgait le lehessen kapcsolni és ki lehessen iktatni a rendszerből. A tőke ezért elégedett vele: gazdasági felfutást hoz olyan területeken, ahol erre már alig mutatkozott lehetőség.",
+		"Ehhez képest, mire a Zöld Átállás jelmondatai és törekvései közül néhány dolgot valahogy át lehetett tolni a törvénykezés végtelenjén, egy újabb tematika formáló témával lett tele a közélet: a mesterséges intelligenciát kiszolgáló adatcentrumok hely-, víz- és energiaigényével. Természetesen lehet matekozni azon, hogy miből mennyi kell, és ez hogyan viszonyul a Zöld Átállás alapvető elemeihez, de valószínűleg nem érdemes, mert csak kisiklat minden jószándékot. Helyette valami más az, amit fontos látnunk: ha a Zöld Átállás a kapitalizmus önmentő mechanizmusai közül a legutolsó, akkor az AI a legeslegutolsó. Ha azt vesszük alapul, hogy középtávon mennyi munkát tud átvenni az emberektől, akkor elmondhatjuk, hogy annak a körnek, amelyik ilyen adatcentrumokat képes építeni és működtetni jó eséllyel beigazolódnak a várakozásai. Viszont ha hozzávesszük, hogy milyen ütemben amortizálódik az egész infrastruktúra, miközben a teljesítménynövelés kényszere egyre nagyobb, akkor nem állunk távol attól a következtetéstől, hogy ezt – a Zöld Átállással ellentétben – az utolsó lufinak mondhassuk.",
+		"Valószínű, hogy az adatcentrumokban fektetett pénz sokkal jobb célt szolgálna, ha azt a polikrízis feltérképezésére és a folyamatosan érkező krízisek kezelésére szánnák, de az nem hoz növekedést. Márpedig akinél a pénz van, az növekedést akar és annak a körnek már valószínűleg rég megvannak a maga túlélési stratégiái. Így miközben újra és újra a nagyobb jólét ígéretére szavazunk, valójában csak mélyebbre ássuk azt a gödröt, amelybe végül élve kényszerülünk majd belefeküdni.",
+	],
+};
+
 // A kisesszé adatai a magazin listájában és saját oldalán egyaránt megjelennek.
 export const tevesTarsitasok: Article = {
 	id: "teves-tarsitasok-demokracia-es-kapitalizmus",
@@ -145,4 +174,4 @@ export const warrenBuffett: Article = {
 	],
 };
 
-export const esszek: Article[] = [tevesTarsitasok, ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid, warrenBuffett];
+export const esszek: Article[] = [mestersegesIntelligenciaEsZoldAtallas, tevesTarsitasok, ketpartRendszer, semmidSeLesz, partalapitasok, arokEsHid, warrenBuffett];
