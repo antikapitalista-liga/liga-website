@@ -1,5 +1,14 @@
+---
+interface Props {
+	author?: string;
+}
+
+const { author = "N. Horváth Tamás" } = Astro.props;
+---
+
 <div class="article-byline">
-	<p>Szerző: N. Horváth Tamás</p>
+	<!-- Az adatban megadott szerzőt mutatja, a többi cikknek megtartva a szokásos alapértelmezést. -->
+	<p>Szerző: {author}</p>
 </div>
 
 <style>

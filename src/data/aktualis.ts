@@ -3,6 +3,8 @@ export interface Article {
 	slug: string;
 	title: string;
 	subtitle: string;
+	// Allows organization-authored articles to override the site's standard byline.
+	author?: string;
 	publishedAt: string;
 	publishedLabel: string;
 	url: string;
@@ -27,7 +29,7 @@ export const aktualisCategories = [
 	},
 	{
 		slug: "hirdetmenyek",
-		label: "Hirdetmények",
+		label: "Állásfoglalások, Közlemények",
 		englishLabel: "Announcements",
 	},
 	{
@@ -70,6 +72,23 @@ export const honlapNews = {
 export const partyArticles: Article[] = [honlapNews];
 
 export const announcementArticles: Article[] = [
+	{
+		id: "kozlemeny-261218",
+		slug: "kozlemeny-261218",
+		title: "Közlemény 261218",
+		subtitle: "A Liga nem kíván részt venni a mindennapok politikai látványszínházában!",
+		author: "Antikapitalista Liga",
+		publishedAt: "2026-12-18",
+		publishedLabel: "2026. december 18.",
+		url: "/aktualis/hirdetmenyek/kozlemeny-261218/",
+		paragraphs: [
+			"A napi politikai eseményekre csak a legritkább esetben reagálunk, mivel meggyőződésünk, hogy ezek többnyire nem, vagy csak érintőlegesen kapcsolódnak azokhoz az alapvető, strukturális problémákhoz, amelyekkel társadalmunknak akaratától és felkészültségétől függetlenül, elkerülhetetlenül szembe kell néznie. A jelenlegi politikai szereplők túlnyomó többségének gondolkodásmódja és hozzáállása nem kínál érdemi válaszokat a Magyarország és az egész világ előtt álló közép- és hosszú távú kihívásokra.",
+			{
+				text: "Ugyanakkor üdvözlünk minden olyan apró változást, amely kívül esik ezen a körön!",
+				highlighted: true,
+			},
+		],
+	},
 	{
 		id: "gazdatlan-temakorok",
 		slug: "gazdatlan-temakorok",

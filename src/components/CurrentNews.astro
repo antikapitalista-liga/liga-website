@@ -13,7 +13,8 @@ const { article, compact = false } = Astro.props;
 
 <div class:list={["current-news", compact && "current-news-compact"]} lang="hu">
 	<a href={article.url}><span class="current-article-title">{article.title}</span></a>
-	{!compact && <ArticleByline />}
+	<!-- Az egyedi szerzőt továbbítja a byline komponensnek; tömör megjelenítésnél a byline rejtve marad. -->
+	{!compact && <ArticleByline author={article.author} />}
 	<strong>{article.subtitle}</strong>
 	{!compact && (
 		<>

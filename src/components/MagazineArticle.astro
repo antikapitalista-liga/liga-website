@@ -22,7 +22,8 @@ const imageAfterParagraph = article.imageAfterParagraph ?? article.paragraphs.le
 	<h2 class="current-article-title" id={`${article.id}-title`}>
 		{linkTitle ? <a href={article.url}>{article.title}</a> : article.title}
 	</h2>
-	<ArticleByline />
+	<!-- A cikkadat szerzőjét továbbítja a byline komponensnek, amely az alapértelmezett nevet is kezeli. -->
+	<ArticleByline author={article.author} />
 	<div class="article-body">
 		<p><strong>{article.subtitle}</strong></p>
 		{article.paragraphs.slice(0, imageAfterParagraph).map((paragraph) => (
